@@ -7,6 +7,12 @@ import { makePieces } from '../src/render3d/fold.js';
 // 结构页是一张生产刀版，3D 会把组合翼片拆开、把卷筒分段，并可省略成品内藏糊口；
 // 因此这里核对语义库存，而不是把 2D fill 数量与 3D mesh 数量简单画等号。
 const CONTRACTS = {
+  tri:{pieces:1,main:5,accessory:0,glue:0,panels:5,asm:[]},
+  pent:{pieces:1,main:7,accessory:0,glue:0,panels:7,asm:[]},
+  oct:{pieces:1,main:10,accessory:0,glue:0,panels:10,asm:[]},
+  sleeve:{pieces:1,main:4,accessory:0,glue:1,panels:4,asm:[]},
+  fullcap:{pieces:2,main:10,accessory:8,glue:0,panels:10,asm:['lid']},
+  tray: { pieces:1, main:5, accessory:4, glue:0, panels:5, asm:[] },
   rte:     { pieces: 1, main: 6, accessory: 6, glue: 1, panels: 6, asm: [] },
   ste:     { pieces: 1, main: 6, accessory: 6, glue: 1, panels: 6, asm: [] },
   mailer:  { pieces: 1, main: 6, accessory: 5, glue: 0, panels: 6, asm: [] },

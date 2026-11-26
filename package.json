@@ -1,23 +1,29 @@
 {
-  "name": "openbox3d",
+  "name": "wanhe-box-library",
   "version": "0.1.0",
-  "description": "OpenBox3D 苏哇工作台 — 浏览器内的包装盒设计工作台：参数化刀版、分层设计、PBR 3D 折叠预览与印刷 PDF 导出",
+  "description": "万盒开卷 · 一款纯前端开源、0 基础上手的可编辑 3D 盒型库",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yuyou-dev/OpenBox3D.git"
+    "url": "https://github.com/Alanhimself0609/wanhe-box-library.git"
   },
   "type": "module",
   "scripts": {
     "dev": "vite",
     "prebuild": "npm run check:template-sync",
     "build": "vite build",
-    "build:pages": "npm run check:template-sync && vite build --base=/OpenBox3D/",
+    "build:pages": "npm run build",
     "check:template-sync": "node scripts/check-template-sync.mjs",
     "preset:from": "node scripts/boxproj-to-preset.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "@svgdotjs/svg.js": "3.2.5",
+    "ag-psd": "34.2.2",
+    "lcms-wasm": "1.0.5",
+    "paper": "0.17.0",
+    "pdf-lib": "1.17.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "three": "0.184.0"

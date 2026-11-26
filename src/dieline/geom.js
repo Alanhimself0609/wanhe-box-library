@@ -1,7 +1,7 @@
 // 几何求值：刀版几何是全系统唯一权威数据。
 // 2D 视图、3D 网格、PDF 导出全部由本函数派生；按参数 key 缓存。
 // 手动编辑存为覆盖指令流（ovr 节点位移、typeOvr 线型切换），在模板求值结果上重放。
-import { genTuck, genMailer, genTray, genSleeve, genTube } from './templates.js';
+import { prismSides,lidDepth,genTuck, genMailer, genTray, genSleeve, genTube } from './templates.js';
 
 let _key = null, _val = null;
 
@@ -36,10 +36,12 @@ export function geomOf(s, t) {
   if (s.tpl === 'rte' || s.tpl === 'ste') genTuck(ctx, s, t, s.tpl === 'rte');
   else if (s.tpl === 'mailer') genMailer(ctx, s, t);
   else if (s.tpl === 'cyl') genTube(ctx, s, t, 24, Math.PI * s.L / 24);
-  else if (s.tpl === 'hex') genTube(ctx, s, t, 6, s.W);
-  else if (s.tpl === 'lidbase') {
+  else if (prismSides[s.tpl]) genTube(ctx,s,t,prismSides[s.tpl],s.W);
+  else if (s.tpl==='sleeve') genSleeve(ctx,s,t,0);
+  else if (s.tpl === 'tray') genTray(ctx,s.L,s.W,s.H,0,'纸托',{prefix:'base',centerId:'base-bottom',centerMeta:{role:'hero',surface:'outside',up:'top'}});
+  else if (s.tpl === 'lidbase'||s.tpl==='fullcap') {
     const w1 = genTray(ctx, s.L, s.W, s.H, 0, '底盒', { prefix: 'base', centerId: 'base-bottom' });
-    genTray(ctx, s.L + 2 * t + 1, s.W + 2 * t + 1, Math.max(14, s.H * 0.45), w1 + 28, '盒盖（+1mm/边 放量）', { prefix: 'lid', centerId: 'lid-top', centerMeta: { role: 'hero', surface: 'outside', up: 'top' } });
+    genTray(ctx, s.L + 2 * t + 1, s.W + 2 * t + 1, lidDepth(s.tpl,s.H), w1 + 28, '盒盖（+1mm/边 放量）', { prefix: 'lid', centerId: 'lid-top', centerMeta: { role: 'hero', surface: 'outside', up: 'top' } });
   } else if (s.tpl === 'drawer') {
     const w1 = genTray(ctx, s.L, s.W, s.H, 0, '内盒（抽屉）', { prefix: 'drawer', centerId: 'drawer-bottom' });
     genSleeve(ctx, s, t, w1 + 28);

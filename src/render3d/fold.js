@@ -2,7 +2,7 @@
 // 每面板标注 uvRect（2D 刀版坐标 mm）+ attach（2D 中与母板的相邻边），
 // buildNode 累计 rotZ（0/90/180/270），按规则自动求 flip——主体板零手工方向标定
 import * as THREE from 'three';
-import { discBbox } from '../dieline/templates.js';
+import { prismSides,lidDepth,discBbox } from '../dieline/templates.js';
 
 const deg = d => d * Math.PI / 180;
 export const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -305,22 +305,23 @@ export function makePieces(tpl, L, W, H, t, glue) {
     return {
       lx: Lt, ly: Wt, uv: [cx1, hh, Lt, Wt], kids: [
         {
-          edge: 'far', out: hh, uv: [cx1, cy2, Lt, hh], attach: 'b', kids: [
-            { edge: 'xmin', out: eo, shape: 'ear', uv: [ox, cy2, hh, hh], attach: 'l' },
-            { edge: 'xmax', out: eo, shape: 'ear', uv: [cx2, cy2, hh, hh], attach: 'r' }]
-        },
-        {
-          edge: 'near', out: hh, uv: [cx1, 0, Lt, hh], attach: 't', kids: [
+          edge: 'far', out: hh, uv: [cx1, 0, Lt, hh], attach: 't', kids: [
             { edge: 'xmin', out: eo, shape: 'ear', uv: [ox, 0, hh, hh], attach: 'l' },
             { edge: 'xmax', out: eo, shape: 'ear', uv: [cx2, 0, hh, hh], attach: 'r' }]
+        },
+        {
+          edge: 'near', out: hh, uv: [cx1, cy2, Lt, hh], attach: 'b', kids: [
+            { edge: 'xmin', out: eo, shape: 'ear', uv: [ox, cy2, hh, hh], attach: 'l' },
+            { edge: 'xmax', out: eo, shape: 'ear', uv: [cx2, cy2, hh, hh], attach: 'r' }]
         },
         { edge: 'xmin', out: hh, uv: [ox, hh, hh, Wt], attach: 'l' },
         { edge: 'xmax', out: hh, uv: [cx2, hh, hh, Wt], attach: 'r' }
       ]
     };
   };
-  if (tpl === 'lidbase') {
-    const hh2 = Math.max(14, H * 0.45);
+  if (tpl === 'tray') return [{tree:{...tray(L,W,H,0),panelId:'base-bottom',role:'hero',surface:'outside',up:'top'},sign:-1,lift:H,off:[0,0],flip:1}];
+  if (tpl === 'lidbase'||tpl==='fullcap') {
+    const hh2 = lidDepth(tpl,H);
     const L2 = L + 2 * t + 1, W2 = W + 2 * t + 1, D = L + 2 * H + 45;
     const ox2 = 2 * H + L + 28;
     return [
@@ -329,8 +330,8 @@ export function makePieces(tpl, L, W, H, t, glue) {
     ];
   }
   // 卷筒盒（圆柱 24 棱 / 六边形 6 棱）：p0 根段 → xmax 出 p1 → far 逐段卷合；正 N 边形顶/底盖
-  if (tpl === 'cyl' || tpl === 'hex') {
-    const N = tpl === 'cyl' ? 24 : 6;
+  if (tpl === 'cyl' || prismSides[tpl]) {
+    const N = tpl === 'cyl' ? 24 : prismSides[tpl];
     const wSeg = tpl === 'cyl' ? Math.PI * L / 24 : W;
     const bh = H + t;
     const { a, Rp, h } = discBbox(N, wSeg);
@@ -343,12 +344,12 @@ export function makePieces(tpl, L, W, H, t, glue) {
       { edge: 'far', out: h, shape: 'disc', n: N, uv: [wSeg / 2 - Rp, -(a + Rp), 2 * Rp, a + Rp], attach: 't' },
       { edge: 'near', out: h, shape: 'disc', n: N, uv: [wSeg / 2 - Rp, bh, 2 * Rp, a + Rp], attach: 'b' }
     ].filter(Boolean);
-    return [{ tree: { lx: wSeg, ly: bh, uv: [0, 0, wSeg, bh], panelId: 'tube-body', role: 'hero', surface: 'outside', up: 'top', heroRegion: N === 24 ? [9 / 24, 0, 6 / 24, 1] : [3 / 6, 0, 1 / 6, 1], kids }, sign: -1, lift: Rp, off: [0, 0], stand: true }];
+    return [{ tree: { lx: wSeg, ly: bh, uv: [0, 0, wSeg, bh], panelId: 'tube-body', role: 'hero', surface: 'outside', up: 'top', heroRegion: N === 24 ? [9 / 24, 0, 6 / 24, 1] : [Math.floor(N/2)/N,0,1/N,1], kids }, sign: -1, lift: Rp, off: [0, 0], stand: true }];
   }
-  if (tpl !== 'drawer') throw new Error(`未知盒型：${tpl}；请先补齐结构与 3D 同步契约`);
+  if (tpl !== 'drawer'&&tpl!=='sleeve') throw new Error(`未知盒型：${tpl}；请先补齐结构与 3D 同步契约`);
   // drawer：内盒托盘 + 套筒（root uvRot=90：3D lx 沿 2D band 纵向）
   const D2 = L + 2 * H + 45;
-  const oxS = 2 * H + L + 28;
+  const oxS = tpl==='sleeve'?0:2 * H + L + 28;
   const sxs1 = oxS + H + 2 * t, sxs2 = sxs1 + W + 3 * t, sxs3 = sxs2 + H + 3 * t;
   const band = L + 2;
   const sleeve = {
@@ -361,6 +362,7 @@ export function makePieces(tpl, L, W, H, t, glue) {
       }]
     }]
   };
+  if(tpl==='sleeve')return [{tree:sleeve,sign:-1,lift:H,off:[0,0]}];
   return [
     { tree: tray(L, W, H, 0), sign: 1, lift: 0, off: [0, 0], asm: { type: 'drawer', d: D2 } },
     { tree: sleeve, sign: -1, lift: H, off: [D2, 0] }

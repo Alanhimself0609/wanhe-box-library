@@ -12,7 +12,15 @@ export const MATS = [
   { id: 'fluteB', name: 'B 楞瓦楞', t: 3.0, bleed: 5, note: '电商外箱' }
 ];
 
+export const prismSides={tri:3,pent:5,hex:6,oct:8};
+export const lidDepth=(type,h)=>type==='fullcap'?h:Math.max(14,h*.45);
 export const TPLS = [
+  {id:'tri',code:'TRI',name:'三棱盒',sub:'三角筒'},
+  {id:'pent',code:'PEN',name:'五棱盒',sub:'五棱筒'},
+  {id:'oct',code:'OCT',name:'八棱盒',sub:'八棱筒'},
+  {id:'sleeve',code:'SLV',name:'双开口纸套',sub:'两端开口'},
+  {id:'fullcap',code:'FLD',name:'全盖式天地盖',sub:'深盖套底'},
+  { id:'tray', code:'TRY', name:'敞口纸托', sub:'单片 · 无盖' },
   { id: 'rte', code: 'RTE', name: '反插盒', sub: '折叠纸盒' },
   { id: 'ste', code: 'STE', name: '直插盒', sub: '折叠纸盒' },
   { id: 'mailer', code: 'MLR', name: '飞机盒', sub: '瓦楞 · 免胶' },
@@ -151,9 +159,10 @@ export function genTray(c, Lt, Wt, hh, ox, nm, panelConfig = {}) {
   const TW = 2 * hh + Lt, TH = 2 * hh + Wt;
   const prefix = panelConfig.prefix || 'tray', center = c.rect(cx1, cy1, Lt, Wt);
   c.fill(center); c.region(center, { panelId: panelConfig.centerId || `${prefix}-bottom`, surface: 'outside', up: 'top', ...(panelConfig.centerMeta || {}) }); c.label(cx1 + Lt / 2, cy1 + Wt / 2, '底面'); c.safeR(cx1, cy1, Lt, Wt);
+  const flipped = prefix && prefix !== 'lid';
   const back = c.rect(cx1, 0, Lt, hh), front = c.rect(cx1, cy2, Lt, hh), left = c.rect(ox, cy1, hh, Wt), right = c.rect(cx2, cy1, hh, Wt);
-  c.fill(back); c.region(back, { panelId: `${prefix}-back`, surface: 'outside', up: 'top' });
-  c.fill(front); c.region(front, { panelId: `${prefix}-front`, surface: 'outside', up: 'top' });
+  c.fill(back); c.region(back, { panelId: `${prefix}-${flipped ? 'front' : 'back'}`, surface: 'outside', up: 'top' });
+  c.fill(front); c.region(front, { panelId: `${prefix}-${flipped ? 'back' : 'front'}`, surface: 'outside', up: 'top' });
   c.fill(left); c.region(left, { panelId: `${prefix}-left`, surface: 'outside', up: 'top' });
   c.fill(right); c.region(right, { panelId: `${prefix}-right`, surface: 'outside', up: 'top' });
   c.label(ox + TW / 2, -8, nm, 4.5);

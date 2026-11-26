@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "lidbase",
+    "name": "天地盖",
+    "category": "套盖与抽拉",
+    "opening": "套盖",
+    "action": "整盖提起",
+    "templates": [
+      "lidbase",
+      "fullcap"
+    ],
+    "aliases": [
+      "浅盖",
+      "深盖",
+      "全盖"
+    ],
+    "cover": "box-library/covers/lidbase.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "drawer",
+    "name": "抽屉盒",
+    "category": "套盖与抽拉",
+    "opening": "抽拉",
+    "action": "从外套抽出内托",
+    "templates": [
+      "drawer"
+    ],
+    "aliases": [
+      "抽拉盒"
+    ],
+    "cover": "box-library/covers/drawer.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "sleeve",
+    "name": "双开口纸套",
+    "category": "套盖与抽拉",
+    "opening": "抽拉",
+    "action": "从任一端推出内盒",
+    "templates": [
+      "sleeve"
+    ],
+    "aliases": [
+      "腰封",
+      "滑套"
+    ],
+    "cover": "box-library/covers/sleeve.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "ste",
+    "name": "插口彩盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "掀开插舌取物",
+    "templates": [
+      "ste",
+      "rte"
+    ],
+    "aliases": [
+      "直插",
+      "反插"
+    ],
+    "cover": "box-library/covers/ste.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "tuck-top-auto-bottom",
+    "name": "插盖糊底盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "掀起插盖，盒底自动成型",
+    "templates": [
+      "tuck-top-auto-bottom"
+    ],
+    "aliases": [
+      "自动底"
+    ],
+    "cover": "box-library/covers/tuck-top-auto-bottom.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "rsc",
+    "name": "对口运输箱",
+    "category": "运输与周转",
+    "opening": "摇盖",
+    "action": "打开对合的摇盖",
+    "templates": [
+      "rsc",
+      "card-deck"
+    ],
+    "aliases": [
+      "对口箱",
+      "胶封卡牌"
+    ],
+    "cover": "box-library/covers/rsc.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "hsc",
+    "name": "半开槽箱",
+    "category": "运输与周转",
+    "opening": "敞口",
+    "action": "从敞口处取物",
+    "templates": [
+      "hsc"
+    ],
+    "aliases": [
+      "半开口运输箱"
+    ],
+    "cover": "box-library/covers/hsc.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "card-deck-lock",
+    "name": "锁舌卡牌盒",
+    "category": "卡牌与数码",
+    "opening": "插口",
+    "action": "解开锁舌翻盖",
+    "templates": [
+      "card-deck-lock"
+    ],
+    "aliases": [
+      "锁盖"
+    ],
+    "cover": "box-library/covers/card-deck-lock.jpg",
+    "coverSource": "PackBox Studio · 使用手册图 11"
+  },
+  {
+    "id": "mailer",
+    "name": "飞机盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "释放侧翼，翻起连体盒盖",
+    "templates": [
+      "mailer"
+    ],
+    "aliases": [
+      "邮寄盒"
+    ],
+    "cover": "box-library/covers/mailer.jpg",
+    "coverSource": "Pacxio · Dieline Tee 包装示例"
+  },
+  {
+    "id": "tray",
+    "name": "敞口纸托",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "从敞口处取物",
+    "templates": [
+      "tray"
+    ],
+    "aliases": [
+      "托盘"
+    ],
+    "cover": "box-library/covers/tray.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "auto-lock-tray",
+    "name": "锁底展示托",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "撑开盒体锁底成型",
+    "templates": [
+      "auto-lock-tray"
+    ],
+    "aliases": [
+      "自动锁底托"
+    ],
+    "cover": "box-library/covers/auto-lock-tray.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "cyl",
+    "name": "圆筒盒",
+    "category": "圆筒与多棱",
+    "opening": "端盖",
+    "action": "打开圆形端盖",
+    "templates": [
+      "cyl"
+    ],
+    "aliases": [
+      "圆柱"
+    ],
+    "cover": "box-library/covers/cyl.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "hex",
+    "name": "多棱盒",
+    "category": "圆筒与多棱",
+    "opening": "端盖",
+    "action": "从多边形端盖开启",
+    "templates": [
+      "tri",
+      "pent",
+      "hex",
+      "oct"
+    ],
+    "aliases": [
+      "三棱",
+      "五棱",
+      "六棱",
+      "八棱",
+      "多边形"
+    ],
+    "cover": "box-library/covers/hex.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "px-0217",
+    "name": "屋顶手提盒",
+    "category": "手提与展示",
+    "opening": "提手",
+    "action": "提手",
+    "templates": [
+      "px-0217"
+    ],
+    "aliases": [
+      "0217",
+      "食品礼赠"
+    ],
+    "code": "0217",
+    "use": "食品礼赠",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        160,
+        90,
+        140
+      ],
+      [
+        200,
+        112,
+        175
+      ]
+    ],
+    "cover": "box-library/covers/px-0217.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0217"
+  },
+  {
+    "id": "px-a20-21-01-01",
+    "name": "挂孔彩盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "插口",
+    "templates": [
+      "px-a20-21-01-01"
+    ],
+    "aliases": [
+      "A20.21.01.01",
+      "挂架零售"
+    ],
+    "code": "A20.21.01.01",
+    "use": "挂架零售",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        90,
+        45,
+        140
+      ],
+      [
+        112,
+        56,
+        175
+      ]
+    ],
+    "cover": "box-library/covers/px-a20-21-01-01.jpg",
+    "coverSource": "Pacxio 0.0.4 · A20.21.01.01"
+  },
+  {
+    "id": "px-0722",
+    "name": "八角开窗盒",
+    "category": "折叠插口",
+    "opening": "锁底",
+    "action": "锁底",
+    "templates": [
+      "px-0722"
+    ],
+    "aliases": [
+      "0722",
+      "开窗零售"
+    ],
+    "code": "0722",
+    "use": "开窗零售",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        150,
+        75,
+        160
+      ],
+      [
+        188,
+        94,
+        200
+      ]
+    ],
+    "cover": "box-library/covers/px-0722.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0722"
+  },
+  {
+    "id": "px-0801",
+    "name": "斜口陈列盒",
+    "category": "手提与展示",
+    "opening": "敞口",
+    "action": "敞口",
+    "templates": [
+      "px-0801"
+    ],
+    "aliases": [
+      "0801",
+      "柜台陈列"
+    ],
+    "code": "0801",
+    "use": "柜台陈列",
+    "hero": "main:front",
+    "openOnly": true,
+    "specs": [
+      [
+        220,
+        140,
+        160
+      ],
+      [
+        275,
+        175,
+        200
+      ]
+    ],
+    "cover": "box-library/covers/px-0801.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0801"
+  },
+  {
+    "id": "px-0711",
+    "name": "自动锁底运输箱",
+    "category": "运输与周转",
+    "opening": "锁底",
+    "action": "锁底",
+    "templates": [
+      "px-0711"
+    ],
+    "aliases": [
+      "0711",
+      "电商寄送"
+    ],
+    "code": "0711",
+    "use": "电商寄送",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        220,
+        140,
+        110
+      ],
+      [
+        275,
+        175,
+        138
+      ]
+    ],
+    "cover": "box-library/covers/px-0711.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0711"
+  },
+  {
+    "id": "px-0425",
+    "name": "四壁双层托盘",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "敞口",
+    "templates": [
+      "px-0425"
+    ],
+    "aliases": [
+      "0425",
+      "食品托盘"
+    ],
+    "code": "0425",
+    "use": "食品托盘",
+    "hero": "main:front",
+    "openOnly": true,
+    "specs": [
+      [
+        240,
+        160,
+        45
+      ],
+      [
+        300,
+        200,
+        56
+      ]
+    ],
+    "cover": "box-library/covers/px-0425.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0425"
+  },
+  {
+    "id": "px-a55-20-03-01",
+    "name": "插盖扣底盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "插口",
+    "templates": [
+      "px-a55-20-03-01"
+    ],
+    "aliases": [
+      "A55.20.03.01",
+      "日化零售"
+    ],
+    "code": "A55.20.03.01",
+    "use": "日化零售",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        100,
+        60,
+        140
+      ],
+      [
+        125,
+        75,
+        175
+      ]
+    ],
+    "cover": "box-library/covers/px-a55-20-03-01.jpg",
+    "coverSource": "Pacxio 0.0.4 · A55.20.03.01"
+  },
+  {
+    "id": "px-a20-40-03-01",
+    "name": "侧插盖盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "插口",
+    "templates": [
+      "px-a20-40-03-01"
+    ],
+    "aliases": [
+      "A20.40.03.01",
+      "侧开零售"
+    ],
+    "code": "A20.40.03.01",
+    "use": "侧开零售",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        120,
+        65,
+        150
+      ],
+      [
+        150,
+        81,
+        188
+      ]
+    ],
+    "cover": "box-library/covers/px-a20-40-03-01.jpg",
+    "coverSource": "Pacxio 0.0.4 · A20.40.03.01"
+  },
+  {
+    "id": "px-0207",
+    "name": "六格分隔箱",
+    "category": "运输与周转",
+    "opening": "翻盖",
+    "action": "翻盖",
+    "templates": [
+      "px-0207"
+    ],
+    "aliases": [
+      "0207",
+      "瓶装分隔"
+    ],
+    "code": "0207",
+    "use": "瓶装分隔",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        300,
+        180,
+        150
+      ],
+      [
+        375,
+        225,
+        188
+      ]
+    ],
+    "cover": "box-library/covers/px-0207.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0207"
+  },
+  {
+    "id": "px-0218",
+    "name": "锁舌叠盖箱",
+    "category": "运输与周转",
+    "opening": "锁舌",
+    "action": "锁舌",
+    "templates": [
+      "px-0218"
+    ],
+    "aliases": [
+      "0218",
+      "物流包装"
+    ],
+    "code": "0218",
+    "use": "物流包装",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        220,
+        140,
+        100
+      ],
+      [
+        275,
+        175,
+        125
+      ]
+    ],
+    "cover": "box-library/covers/px-0218.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0218"
+  },
+  {
+    "id": "px-0886",
+    "name": "撕拉条电商盒",
+    "category": "运输与周转",
+    "opening": "撕开",
+    "action": "撕开",
+    "templates": [
+      "px-0886"
+    ],
+    "aliases": [
+      "0886",
+      "电商寄递"
+    ],
+    "code": "0886",
+    "use": "电商寄递",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        240,
+        160,
+        90
+      ],
+      [
+        300,
+        200,
+        112
+      ]
+    ],
+    "cover": "box-library/covers/px-0886.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0886"
+  },
+  {
+    "id": "px-0222",
+    "name": "平顶手提盒",
+    "category": "手提与展示",
+    "opening": "提手",
+    "action": "提手",
+    "templates": [
+      "px-0222"
+    ],
+    "aliases": [
+      "0222",
+      "礼品提携"
+    ],
+    "code": "0222",
+    "use": "礼品提携",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        180,
+        100,
+        150
+      ],
+      [
+        225,
+        125,
+        188
+      ]
+    ],
+    "cover": "box-library/covers/px-0222.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0222"
+  },
+  {
+    "id": "px-0435",
+    "name": "可堆叠水果托",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "敞口",
+    "templates": [
+      "px-0435"
+    ],
+    "aliases": [
+      "0435",
+      "生鲜周转"
+    ],
+    "code": "0435",
+    "use": "生鲜周转",
+    "hero": "main:front",
+    "openOnly": true,
+    "specs": [
+      [
+        300,
+        200,
+        60
+      ],
+      [
+        375,
+        250,
+        75
+      ]
+    ],
+    "cover": "box-library/covers/px-0435.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0435"
+  },
+  {
+    "id": "px-0476",
+    "name": "八角翻盖盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "翻盖",
+    "templates": [
+      "px-0476"
+    ],
+    "aliases": [
+      "0476",
+      "烘焙礼盒"
+    ],
+    "code": "0476",
+    "use": "烘焙礼盒",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        180,
+        180,
+        60
+      ],
+      [
+        225,
+        225,
+        75
+      ]
+    ],
+    "cover": "box-library/covers/px-0476.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0476"
+  },
+  {
+    "id": "px-0825",
+    "name": "前开口取货盒",
+    "category": "手提与展示",
+    "opening": "敞口",
+    "action": "敞口",
+    "templates": [
+      "px-0825"
+    ],
+    "aliases": [
+      "0825",
+      "货架取用"
+    ],
+    "code": "0825",
+    "use": "货架取用",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        210,
+        150,
+        140
+      ],
+      [
+        262,
+        188,
+        175
+      ]
+    ],
+    "cover": "box-library/covers/px-0825.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0825"
+  },
+  {
+    "id": "px-0457",
+    "name": "扣角托盘",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "敞口",
+    "templates": [
+      "px-0457"
+    ],
+    "aliases": [
+      "0457",
+      "组合陈列"
+    ],
+    "code": "0457",
+    "use": "组合陈列",
+    "hero": "main:front",
+    "openOnly": true,
+    "specs": [
+      [
+        210,
+        150,
+        45
+      ],
+      [
+        262,
+        188,
+        56
+      ]
+    ],
+    "cover": "box-library/covers/px-0457.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0457"
+  },
+  {
+    "id": "px-0446",
+    "name": "开孔杯托",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "敞口",
+    "templates": [
+      "px-0446"
+    ],
+    "aliases": [
+      "0446",
+      "饮品固定"
+    ],
+    "code": "0446",
+    "use": "饮品固定",
+    "hero": "main:front",
+    "openOnly": true,
+    "specs": [
+      [
+        200,
+        140,
+        55
+      ],
+      [
+        250,
+        175,
+        69
+      ]
+    ],
+    "cover": "box-library/covers/px-0446.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0446"
+  },
+  {
+    "id": "px-0310",
+    "name": "双端套盖盒",
+    "category": "套盖与抽拉",
+    "opening": "套盖",
+    "action": "套盖",
+    "templates": [
+      "px-0310"
+    ],
+    "aliases": [
+      "0310",
+      "两端取物"
+    ],
+    "code": "0310",
+    "use": "两端取物",
+    "hero": "body:front",
+    "openOnly": false,
+    "specs": [
+      [
+        200,
+        130,
+        150
+      ],
+      [
+        250,
+        162,
+        188
+      ]
+    ],
+    "cover": "box-library/covers/px-0310.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0310"
+  },
+  {
+    "id": "px-0322",
+    "name": "切角天地盖",
+    "category": "套盖与抽拉",
+    "opening": "套盖",
+    "action": "套盖",
+    "templates": [
+      "px-0322"
+    ],
+    "aliases": [
+      "0322",
+      "礼赠陈列"
+    ],
+    "code": "0322",
+    "use": "礼赠陈列",
+    "hero": "base:front",
+    "openOnly": false,
+    "specs": [
+      [
+        200,
+        150,
+        65
+      ],
+      [
+        250,
+        188,
+        81
+      ]
+    ],
+    "cover": "box-library/covers/px-0322.jpg",
+    "coverSource": "Pacxio 0.0.4 · 0322"
+  },
+  {
+    "id": "px-tear-display-tray",
+    "name": "撕开式展示托盒",
+    "category": "手提与展示",
+    "opening": "撕开",
+    "action": "撕开",
+    "templates": [
+      "px-tear-display-tray"
+    ],
+    "aliases": [
+      "tear_display_tray",
+      "零售陈列"
+    ],
+    "code": "tear_display_tray",
+    "use": "零售陈列",
+    "hero": "main:front",
+    "openOnly": false,
+    "specs": [
+      [
+        240,
+        150,
+        120
+      ],
+      [
+        300,
+        188,
+        150
+      ]
+    ],
+    "cover": "box-library/covers/px-tear-display-tray.jpg",
+    "coverSource": "Pacxio 0.0.4 · tear_display_tray"
+  },
+  {
+    "id": "book-magnetic",
+    "name": "书型翻盖礼盒",
+    "category": "套盖与抽拉",
+    "opening": "翻盖",
+    "action": "像翻书一样掀开连体盒盖",
+    "templates": [
+      "book-magnetic"
+    ],
+    "aliases": [
+      "书型盒",
+      "磁吸翻盖",
+      "茶礼盒"
+    ],
+    "cover": "box-library/covers/book-magnetic.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "shoulder-box",
+    "name": "围框天地盖",
+    "category": "套盖与抽拉",
+    "opening": "套盖",
+    "action": "提起外盖露出内围框",
+    "templates": [
+      "shoulder-box"
+    ],
+    "aliases": [
+      "围框盒",
+      "香水礼盒",
+      "珠宝盒"
+    ],
+    "cover": "box-library/covers/shoulder-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "hang-tab-tuck",
+    "name": "吊挂插口盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "掀开插舌取物",
+    "templates": [
+      "hang-tab-tuck"
+    ],
+    "aliases": [
+      "挂孔盒",
+      "商超挂架",
+      "耳机盒"
+    ],
+    "cover": "box-library/covers/hang-tab-tuck.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "window-tuck",
+    "name": "开窗插口盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "掀开插舌取物",
+    "templates": [
+      "window-tuck"
+    ],
+    "aliases": [
+      "开窗盒",
+      "可视窗口",
+      "手办盒"
+    ],
+    "cover": "box-library/covers/window-tuck.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "double-wall-tuck",
+    "name": "双壁加厚插口盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "掀开插舌取物",
+    "templates": [
+      "double-wall-tuck"
+    ],
+    "aliases": [
+      "双壁盒",
+      "防撞盒",
+      "精油盒"
+    ],
+    "cover": "box-library/covers/double-wall-tuck.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "pizza-flip",
+    "name": "斜边翻盖薄盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "掀开斜边连体翻盖",
+    "templates": [
+      "pizza-flip"
+    ],
+    "aliases": [
+      "披萨盒",
+      "薄翻盖",
+      "服饰礼盒"
+    ],
+    "cover": "box-library/covers/pizza-flip.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "display-counter",
+    "name": "台面陈列展示盒",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "敞口直接取放",
+    "templates": [
+      "display-counter"
+    ],
+    "aliases": [
+      "陈列盒",
+      "盲盒展示",
+      "柜台盒"
+    ],
+    "cover": "box-library/covers/display-counter.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "angled-tray",
+    "name": "斜口陈列托盘",
+    "category": "翻盖与托盘",
+    "opening": "敞口",
+    "action": "斜口直接取放",
+    "templates": [
+      "angled-tray"
+    ],
+    "aliases": [
+      "斜口托盘",
+      "零食陈列",
+      "货架托盘"
+    ],
+    "cover": "box-library/covers/angled-tray.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "fol-box",
+    "name": "全重叠重型箱",
+    "category": "运输与周转",
+    "opening": "摇盖",
+    "action": "打开全重叠摇盖",
+    "templates": [
+      "fol-box"
+    ],
+    "aliases": [
+      "FOL",
+      "重型箱",
+      "全重叠"
+    ],
+    "cover": "box-library/covers/fol-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "five-panel-folder",
+    "name": "五片式长条折包箱",
+    "category": "运输与周转",
+    "opening": "翻盖",
+    "action": "展开五片环绕折包",
+    "templates": [
+      "five-panel-folder"
+    ],
+    "aliases": [
+      "五片箱",
+      "长条箱",
+      "灯管箱"
+    ],
+    "cover": "box-library/covers/five-panel-folder.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "telescope-tray",
+    "name": "平邮套盖快递箱",
+    "category": "运输与周转",
+    "opening": "套盖",
+    "action": "掀开连体浅套盖",
+    "templates": [
+      "telescope-tray"
+    ],
+    "aliases": [
+      "平邮盒",
+      "套盖快递",
+      "画册盒"
+    ],
+    "cover": "box-library/covers/telescope-tray.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "gable-mini",
+    "name": "迷你梯形手提盒",
+    "category": "手提与展示",
+    "opening": "提手",
+    "action": "解开提手锁扣开盒",
+    "templates": [
+      "gable-mini"
+    ],
+    "aliases": [
+      "手提盒",
+      "喜糖盒",
+      "梯形盒"
+    ],
+    "cover": "box-library/covers/gable-mini.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "flip-clamshell",
+    "name": "磁吸翻盖书型盒",
+    "category": "套盖与抽拉",
+    "opening": "翻盖",
+    "action": "掀开磁吸连体盖",
+    "templates": [
+      "flip-clamshell"
+    ],
+    "aliases": [
+      "磁吸书盒",
+      "翻盖礼盒",
+      "数码套装盒"
+    ],
+    "cover": "box-library/covers/flip-clamshell.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "double-door-gift",
+    "name": "双开门对开礼盒",
+    "category": "套盖与抽拉",
+    "opening": "翻盖",
+    "action": "左右双盖向中心对开闭合",
+    "templates": [
+      "double-door-gift"
+    ],
+    "aliases": [
+      "双开门礼盒",
+      "对开礼盒",
+      "节庆礼盒"
+    ],
+    "cover": "box-library/covers/double-door-gift.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "drawer-ribbon",
+    "name": "指抠抽拉礼盒",
+    "category": "套盖与抽拉",
+    "opening": "抽拉",
+    "action": "抠住指缺口拉出内盒",
+    "templates": [
+      "drawer-ribbon"
+    ],
+    "aliases": [
+      "指抠抽屉盒",
+      "香水抽屉盒",
+      "首饰盒"
+    ],
+    "cover": "box-library/covers/drawer-ribbon.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "collar-lidbase",
+    "name": "高围边天地盖",
+    "category": "套盖与抽拉",
+    "opening": "套盖",
+    "action": "高围框导向套合",
+    "templates": [
+      "collar-lidbase"
+    ],
+    "aliases": [
+      "高肩天地盖",
+      "红酒礼盒",
+      "香薰盒"
+    ],
+    "cover": "box-library/covers/collar-lidbase.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "window-sleeve",
+    "name": "开窗抽拉纸套",
+    "category": "套盖与抽拉",
+    "opening": "抽拉",
+    "action": "抽出内托，开窗可见内容物",
+    "templates": [
+      "window-sleeve"
+    ],
+    "aliases": [
+      "开窗腰封",
+      "开窗纸套",
+      "烘焙腰封"
+    ],
+    "cover": "box-library/covers/window-sleeve.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "reverse-tuck-lock",
+    "name": "反插防脱锁口盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "上下反向插舌互锁",
+    "templates": [
+      "reverse-tuck-lock"
+    ],
+    "aliases": [
+      "反插盒",
+      "精华盒",
+      "药盒"
+    ],
+    "cover": "box-library/covers/reverse-tuck-lock.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "crash-lock-bottom",
+    "name": "扣底重物彩盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "底部 1-2-3 互扣承重",
+    "templates": [
+      "crash-lock-bottom"
+    ],
+    "aliases": [
+      "扣底盒",
+      "重物彩盒",
+      "饮料盒"
+    ],
+    "cover": "box-library/covers/crash-lock-bottom.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "dispenser-tuck",
+    "name": "底部抽取条装盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "底部抽取口逐条取用",
+    "templates": [
+      "dispenser-tuck"
+    ],
+    "aliases": [
+      "抽取盒",
+      "挂耳咖啡盒",
+      "茶包盒"
+    ],
+    "cover": "box-library/covers/dispenser-tuck.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "euro-slot-box",
+    "name": "欧式飞机孔挂盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "欧式飞机孔挂架展示",
+    "templates": [
+      "euro-slot-box"
+    ],
+    "aliases": [
+      "飞机孔挂盒",
+      "商超挂盒",
+      "配件挂盒"
+    ],
+    "cover": "box-library/covers/euro-slot-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "bottle-neck-carton",
+    "name": "瓶装内衬定位盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "顶部内衬卡住瓶口定位",
+    "templates": [
+      "bottle-neck-carton"
+    ],
+    "aliases": [
+      "精油盒",
+      "瓶口定位盒",
+      "香水内衬盒"
+    ],
+    "cover": "box-library/covers/bottle-neck-carton.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "side-window-carton",
+    "name": "侧开窗展示彩盒",
+    "category": "折叠插口",
+    "opening": "插口",
+    "action": "正面与侧面连续开窗展示",
+    "templates": [
+      "side-window-carton"
+    ],
+    "aliases": [
+      "侧窗盒",
+      "手办展示盒",
+      "文创橱窗盒"
+    ],
+    "cover": "box-library/covers/side-window-carton.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "card-tuck-thumb",
+    "name": "拇指缺口扑克盒",
+    "category": "卡牌与数码",
+    "opening": "插口",
+    "action": "拇指缺口快速取牌",
+    "templates": [
+      "card-tuck-thumb"
+    ],
+    "aliases": [
+      "扑克盒",
+      "塔罗牌盒",
+      "桌游牌盒"
+    ],
+    "cover": "box-library/covers/card-tuck-thumb.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "mailer-front-lock",
+    "name": "前双锁舌飞机盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "双锁舌插入前壁锁定",
+    "templates": [
+      "mailer-front-lock"
+    ],
+    "aliases": [
+      "双锁飞机盒",
+      "品牌电商盒",
+      "服饰飞机盒"
+    ],
+    "cover": "box-library/covers/mailer-front-lock.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "mailer-cherry-lock",
+    "name": "樱桃锁扣平口盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "圆头樱桃卡扣锁合",
+    "templates": [
+      "mailer-cherry-lock"
+    ],
+    "aliases": [
+      "樱桃锁盒",
+      "订阅盒",
+      "文创电商盒"
+    ],
+    "cover": "box-library/covers/mailer-cherry-lock.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "roll-end-tray",
+    "name": "卷边双层加深托盘",
+    "category": "翻盖与托盘",
+    "opening": "托盘",
+    "action": "四壁内卷加厚，直接盛装",
+    "templates": [
+      "roll-end-tray"
+    ],
+    "aliases": [
+      "卷边托盘",
+      "烘焙深托",
+      "生鲜托盘"
+    ],
+    "cover": "box-library/covers/roll-end-tray.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "hinged-cake-box",
+    "name": "前开式蛋糕翻盖盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "大翻盖开启取放蛋糕",
+    "templates": [
+      "hinged-cake-box"
+    ],
+    "aliases": [
+      "蛋糕盒",
+      "慕斯盒",
+      "生日礼盒"
+    ],
+    "cover": "box-library/covers/hinged-cake-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "sleeve-tray-combo",
+    "name": "抽套烘焙礼盒托",
+    "category": "翻盖与托盘",
+    "opening": "套盖",
+    "action": "腰封盖环套内托",
+    "templates": [
+      "sleeve-tray-combo"
+    ],
+    "aliases": [
+      "月饼盒",
+      "蛋黄酥盒",
+      "伴手礼托"
+    ],
+    "cover": "box-library/covers/sleeve-tray-combo.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "tiered-display-tray",
+    "name": "阶梯柜台陈列托",
+    "category": "翻盖与托盘",
+    "opening": "托盘",
+    "action": "高背板广告 + 阶梯取物",
+    "templates": [
+      "tiered-display-tray"
+    ],
+    "aliases": [
+      "柜台展示盒",
+      "口红陈列托",
+      "盲盒陈列"
+    ],
+    "cover": "box-library/covers/tiered-display-tray.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "css-overlap",
+    "name": "特种接缝运输箱",
+    "category": "运输与周转",
+    "opening": "摇盖",
+    "action": "内外摇盖部分重叠承压",
+    "templates": [
+      "css-overlap"
+    ],
+    "aliases": [
+      "0202 运输箱",
+      "五金周转箱",
+      "工业配件箱"
+    ],
+    "cover": "box-library/covers/css-overlap.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "book-wrap-mailer",
+    "name": "书籍画册防撞包裹箱",
+    "category": "运输与周转",
+    "opening": "翻盖",
+    "action": "环绕折合护角封装",
+    "templates": [
+      "book-wrap-mailer"
+    ],
+    "aliases": [
+      "书籍包裹箱",
+      "画册运输盒",
+      "相框快递盒"
+    ],
+    "cover": "box-library/covers/book-wrap-mailer.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "snap-bottom-shipper",
+    "name": "速折锁底电商箱",
+    "category": "运输与周转",
+    "opening": "摇盖",
+    "action": "免胶带速折锁底发货",
+    "templates": [
+      "snap-bottom-shipper"
+    ],
+    "aliases": [
+      "0713 电商箱",
+      "日百发货箱",
+      "速折箱"
+    ],
+    "cover": "box-library/covers/snap-bottom-shipper.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "flat-apparel-box",
+    "name": "服饰扁平折盒",
+    "category": "翻盖与托盘",
+    "opening": "翻盖",
+    "action": "扁平翻盖带防尘护翼",
+    "templates": [
+      "flat-apparel-box"
+    ],
+    "aliases": [
+      "衬衫盒",
+      "针织衫礼盒",
+      "围巾盒"
+    ],
+    "cover": "box-library/covers/flat-apparel-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "divider-4cell",
+    "name": "四格防撞内格箱",
+    "category": "运输与周转",
+    "opening": "摇盖",
+    "action": "十字内隔档分格防撞",
+    "templates": [
+      "divider-4cell"
+    ],
+    "aliases": [
+      "四格箱",
+      "杯具隔档箱",
+      "酱料套装箱"
+    ],
+    "cover": "box-library/covers/divider-4cell.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "card-two-piece",
+    "name": "精品双件卡牌盒",
+    "category": "卡牌与数码",
+    "opening": "套盖",
+    "action": "厚壁天地套盖直立收纳",
+    "templates": [
+      "card-two-piece"
+    ],
+    "aliases": [
+      "收藏卡盒",
+      "豪华桌游盒",
+      "双件卡盒"
+    ],
+    "cover": "box-library/covers/card-two-piece.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "card-flip-deck",
+    "name": "翻盖卡组收纳盒",
+    "category": "卡牌与数码",
+    "opening": "翻盖",
+    "action": "侧翻磁吸盖 + 半圆取卡口",
+    "templates": [
+      "card-flip-deck"
+    ],
+    "aliases": [
+      "TCG 卡盒",
+      "卡组收纳",
+      "桌游卡盒"
+    ],
+    "cover": "box-library/covers/card-flip-deck.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "slim-device-box",
+    "name": "手机耳机超薄天地盒",
+    "category": "卡牌与数码",
+    "opening": "套盖",
+    "action": "超薄天地套盖",
+    "templates": [
+      "slim-device-box"
+    ],
+    "aliases": [
+      "手机盒",
+      "耳机盒",
+      "智能手表盒"
+    ],
+    "cover": "box-library/covers/slim-device-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "cable-sleeve-box",
+    "name": "数码配件抽拉小盒",
+    "category": "卡牌与数码",
+    "opening": "抽拉",
+    "action": "抽拉内托取出配件",
+    "templates": [
+      "cable-sleeve-box"
+    ],
+    "aliases": [
+      "充电头盒",
+      "数据线盒",
+      "U盘盒"
+    ],
+    "cover": "box-library/covers/cable-sleeve-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "tall-wine-tube",
+    "name": "细长酒瓶香薰圆筒",
+    "category": "圆筒与多棱",
+    "opening": "套盖",
+    "action": "高筒天地盖",
+    "templates": [
+      "tall-wine-tube"
+    ],
+    "aliases": [
+      "红酒筒",
+      "香薰筒",
+      "长茶筒"
+    ],
+    "cover": "box-library/covers/tall-wine-tube.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "flat-tin-cyl",
+    "name": "扁圆茶叶月饼圆盒",
+    "category": "圆筒与多棱",
+    "opening": "套盖",
+    "action": "宽矮圆筒盖",
+    "templates": [
+      "flat-tin-cyl"
+    ],
+    "aliases": [
+      "茶叶圆盒",
+      "月饼圆盒",
+      "曲奇盒"
+    ],
+    "cover": "box-library/covers/flat-tin-cyl.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "trapezoid-prism",
+    "name": "梯形立体棱柱盒",
+    "category": "圆筒与多棱",
+    "opening": "敞口",
+    "action": "梯形开口取物",
+    "templates": [
+      "trapezoid-prism"
+    ],
+    "aliases": [
+      "梯形盒",
+      "四棱台盒",
+      "花茶盒"
+    ],
+    "cover": "box-library/covers/trapezoid-prism.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "diamond-oct-box",
+    "name": "八角精品茶叶礼盒",
+    "category": "圆筒与多棱",
+    "opening": "套盖",
+    "action": "八棱筒盖",
+    "templates": [
+      "diamond-oct-box"
+    ],
+    "aliases": [
+      "八角茶盒",
+      "八棱礼盒",
+      "节日月饼盒"
+    ],
+    "cover": "box-library/covers/diamond-oct-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "pillow-gift",
+    "name": "经典枕头盒",
+    "category": "手提与展示",
+    "opening": "插口",
+    "action": "两端弧面折入封口",
+    "templates": [
+      "pillow-gift"
+    ],
+    "aliases": [
+      "枕头盒",
+      "喜糖枕盒",
+      "伴手礼枕盒"
+    ],
+    "cover": "box-library/covers/pillow-gift.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "pyramid-box",
+    "name": "金字塔尖顶礼盒",
+    "category": "手提与展示",
+    "opening": "收拢",
+    "action": "四面三角向顶点收拢",
+    "templates": [
+      "pyramid-box"
+    ],
+    "aliases": [
+      "金字塔盒",
+      "尖顶喜糖盒",
+      "香薰蜡烛盒"
+    ],
+    "cover": "box-library/covers/pyramid-box.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "paper-tote-bag",
+    "name": "立式折底手提纸袋",
+    "category": "手提与展示",
+    "opening": "敞口",
+    "action": "折底自立 + 打孔提绳",
+    "templates": [
+      "paper-tote-bag"
+    ],
+    "aliases": [
+      "手提纸袋",
+      "伴手礼袋",
+      "购物袋"
+    ],
+    "cover": "box-library/covers/paper-tote-bag.jpg",
+    "coverSource": "模板渲染"
+  },
+  {
+    "id": "takeaway-handle",
+    "name": "餐饮斜顶外带手提盒",
+    "category": "手提与展示",
+    "opening": "手提",
+    "action": "斜顶收拢 + 一体提手",
+    "templates": [
+      "takeaway-handle"
+    ],
+    "aliases": [
+      "外带手提盒",
+      "轻食盒",
+      "烘焙外带盒"
+    ],
+    "cover": "box-library/covers/takeaway-handle.jpg",
+    "coverSource": "模板渲染"
+  }
+]
